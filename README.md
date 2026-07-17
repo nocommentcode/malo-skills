@@ -10,3 +10,8 @@ It will maintian an asuumptions markdown file with questions it would have asked
 
 Used for iterating over a prompt.
 Attempts to make the agent generalise its prompts rather than adding ad-hoc instructions per error case.
+
+## From worktrees
+
+Create and manage isolated git worktrees off fresh master.
+Supports keywords: `open sesame` (open VS Code on a worktree), `fold-in` (bring a worktree's branch into the main repo), and `teardown` (remove a worktree).
